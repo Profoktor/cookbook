@@ -10,4 +10,5 @@ Plätzchen
     berliner_brot
     gewuerzplaetzchen
     ingwerplaetzchen
+    kokosmakronen
     elisen

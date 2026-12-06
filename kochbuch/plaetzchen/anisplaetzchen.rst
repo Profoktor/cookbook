@@ -9,16 +9,16 @@ Anisplätzchen
     * 250g Puderzucker
     * 250g Mehl
     * 2 TL Anispulver (frisch)
+    * 1/2 TL Backpulver
     * 1 Prise Salz
 
 Zubereitung
 ===========
 
-* Eier trennen und die Eigelb mit dem Puderzucker 1/4 Stunde schlagen
-* Eischnee schlagen und mit einem Löffel unterheben
-* Mehl und Anis einsieben und unterheben
+* Puderzucker und Mehl sieben
+* Eier mit allen Zutaten zu einem zähen Teig verarbeiten
 
 Backen
 ------
 
-Mit Teelöffeln Plätzchen auf dem Backblech formen. Die Plätzchen über Nacht im warmen Backofen stehen lassen. Dann bei etwa 130°C bis 150°C (Umluft) für etwa 20 bis 25 Minuten backen.
+Mit Teelöffeln Plätzchen auf dem Backblech formen. Die Plätzchen über Nacht im warmen Backofen stehen lassen. Dann bei etwa 160°C (Ober-/Unterhitze) für etwa 20 Minuten backen.
